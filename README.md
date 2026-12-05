@@ -1,4 +1,4 @@
-# DevOps Skriptlər Repozitoriyası
+# Şirkətin DevOps alətləri
 
 ## Skriptlər
 - vaxt.sh

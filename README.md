@@ -1,4 +1,4 @@
-# DevOps Skriptlər Repozitoriyası
+# Server yoxlama skriptləri
 
 ## Skriptlər
 - vaxt.sh

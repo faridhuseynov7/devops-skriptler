@@ -13,3 +13,4 @@ git clone https://github.com/faridhuseynov7/devops-skriptler.git
 cd devops-skriptler
 ./vaxt.sh
 ```
+Komanda uzvu elave edildi: Ofelya
